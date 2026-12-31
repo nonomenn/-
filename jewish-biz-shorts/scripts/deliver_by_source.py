@@ -18,10 +18,10 @@ for l in open('log/shorts_log.md'):
     gk = c[3] if c[3].startswith('http') else t
     if gk not in titles: titles[gk] = (t, c[3])
     groups.setdefault(titles[gk], []).append((int(m.group(1)), c[5].replace('/', ''), c[6]))
-out = ['ショート動画 納品(元動画ごとのダウンロードリンク)', 'ダウンロード期限: アップロードから30日', '']
+out = []
 for (t, url), items in groups.items():
     items.sort()
-    u = url if url.startswith('http') else '(YouTube上で見つからなかったため確認中です)'
+    u = url if url.startswith('http') else '(YouTubeのURL確認中)'
     key = f'{A}-{B}|{t}|' + ','.join(str(n) for n, _, _ in items)
     if key not in done:
         z = f'/dev/shm/{safe(t)[:60]}.zip'
@@ -40,7 +40,7 @@ for (t, url), items in groups.items():
         json.dump(done, open(DB, 'w'), ensure_ascii=False, indent=1)
         open('output/deliver/納品記録_削除キー.txt', 'a').write(f'[{A}-{B} 元動画ごと] {t} | {link} | 削除キー {dk}\n')
         print('UP', len(items), t, link, flush=True)
-    out += ['━━━━━━━━━━━━━━━━━━━━', f'【元動画】{t}', f'元動画URL: {u}', f'ダウンロード: {done[key]["link"]}', '']
-    out += [f'  ・{h}' for _, h, _ in items] + ['']
+    out += ['━━━━━━━━━━━━━━━━━━━━', t, u, f'ダウンロード: {done[key]["link"]}', '']
+    out += [f'・{h}' for _, h, _ in items] + ['']
 open(LIST, 'w').write('\n'.join(out))
 print('DONE', len(groups), 'sources')
