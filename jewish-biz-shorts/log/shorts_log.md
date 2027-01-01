@@ -247,3 +247,5 @@
 | 2027-01-01 | 【これしてたらヤバい】頭の悪い人の話し方 TOP5 | https://youtu.be/OnUftFYrXws | 05:58〜06:22 + 07:03〜07:25 | 話が通じないと/思われる人が/やってしまう答え方 | output/244_質問に答えない人.mp4 | https://youtu.be/OnUftFYrXws?t=358 |  |
 | 2027-01-01 | 【これしてたらヤバい】頭の悪い人の話し方 TOP5 | https://youtu.be/OnUftFYrXws | 12:44〜13:33 | 「でも」「だって」が/口ぐせの人が/封印すべき言葉 | output/245_でもだってを封印.mp4 | https://youtu.be/OnUftFYrXws?t=764 |  |
 | 2027-01-01 | 【これしてたらヤバい】頭の悪い人の話し方 TOP5 | https://youtu.be/OnUftFYrXws | 15:12〜15:54 | わからないことを/すぐ人に聞く人が/賢くなれない理由 | output/246_すぐ人に聞く人が賢くなれない理由.mp4 | https://youtu.be/OnUftFYrXws?t=912 |  |
+| 2027-01-01 | 【ユダヤ人から聞いた】結果が出ない人の 無駄な努力 TOP3 | https://youtu.be/vqZS0X9-Tls | 04:45〜05:20 + 05:52〜06:02 | 大事な決断を/人に相談して決める人が/知らない落とし穴 | output/247_大事な決断を人に相談する人.mp4 | https://youtu.be/vqZS0X9-Tls?t=285 |  |
+| 2027-01-01 | 【ユダヤ人から聞いた】結果が出ない人の 無駄な努力 TOP3 | https://youtu.be/vqZS0X9-Tls | 06:46〜07:33 | 誰でも稼げる/ビジネスを探している人が/勘違いしていること | output/248_再現性の高いビジネスを探す人.mp4 | https://youtu.be/vqZS0X9-Tls?t=406 |  |
